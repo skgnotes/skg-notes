@@ -14,9 +14,6 @@ One keeps you in the loop. The other closes it.
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
   <div>
-    <a href="https://notes.sijokuruvilla.in/evernote" style="text-decoration: none; color: #0366d6;">Next: Evernote visit →</a>
-  </div>
-  <div>
     <a href="https://notes.sijokuruvilla.in/presence" style="text-decoration: none; color: #0366d6;">← Previous: Your mind is for having ideas, not holding them</a>
   </div>
   <div>

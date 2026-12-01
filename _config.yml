@@ -1,6 +1,6 @@
 # Site settings
 title: Notes | Sijo Kuruvilla George
-email: mail@sijokuruvilla.in
+email: skg@sijokuruvilla.in
 description: >-
   Notes and writings by Sijo Kuruvilla George
 baseurl: ""
@@ -11,10 +11,3 @@ markdown: kramdown
 theme: minima
 plugins:
   - jekyll-feed
-
-exclude:
-  - README.md
-  - blog.md
-  - blog-voice.md
-  - Gemfile
-  - Gemfile.lock
