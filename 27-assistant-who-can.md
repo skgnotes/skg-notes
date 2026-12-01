@@ -86,7 +86,7 @@ The productivity isn't in any one automation. It's in the accumulation.
     <a href="https://notes.sijokuruvilla.in/expensive-to-carry" style="text-decoration: none; color: #0366d6;">Next: Cheap to do, expensive to carry →</a>
   </div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/bold/" style="text-decoration: none; color: #0366d6;">← Previous: The feed you never chose</a>
+    <a href="https://notes.sijokuruvilla.in/where-my-time-goes" style="text-decoration: none; color: #0366d6;">← Previous: Where my time goes</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

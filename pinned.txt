@@ -5,7 +5,6 @@
 /dont-send-the-email
 /touch-it-once
 /big-rocks
-/bold/
 /out-of-the-loop
 /done
 /possible
