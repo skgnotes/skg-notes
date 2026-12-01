@@ -13,6 +13,7 @@ plugins:
   - jekyll-feed
 
 exclude:
+  - pinned.txt
   - README.md
   - blog.md
   - blog-voice.md

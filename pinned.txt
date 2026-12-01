@@ -1,0 +1,11 @@
+# The first posts on the blog, in this order. One permalink per line. Everything else follows, shortest first.
+/work-the-q2s
+/manage-attention
+/expensive-to-carry
+/dont-send-the-email
+/touch-it-once
+/big-rocks
+/bold/
+/out-of-the-loop
+/done
+/possible
