@@ -20,7 +20,7 @@ Best to start with favours that people can readily offer and does not really cos
     <a href="https://notes.sijokuruvilla.in/compliment" style="text-decoration: none; color: #0366d6;">Next: Compliment people →</a>
   </div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/slay" style="text-decoration: none; color: #0366d6;">← Previous: Slaying hoaxes</a>
+    <a href="https://notes.sijokuruvilla.in/mail-works-best" style="text-decoration: none; color: #0366d6;">← Previous: Mail works best</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

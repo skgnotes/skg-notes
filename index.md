@@ -41,7 +41,8 @@ layout: page
 [Bring down cost of experimentation](/reduce)  
 [Almost done](/done)  
 [Rethinking import substitution in the knowledge age](/import-substitution)  
-[Slaying hoaxes](/slay)
+[Slaying hoaxes](/slay)  
+[Mail works best](/mail-works-best)
 
 ## People and influence
 

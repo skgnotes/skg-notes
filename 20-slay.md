@@ -17,7 +17,7 @@ Taking a cue from Brett, each of us can also do our bit towards the phenomenon a
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
   <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#principles" style="text-decoration: none; color: #0366d6;">Principles</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/ask" style="text-decoration: none; color: #0366d6;">Next: Asking for favours & Ben Franklin effect →</a>
+    <a href="https://notes.sijokuruvilla.in/mail-works-best" style="text-decoration: none; color: #0366d6;">Next: Mail works best →</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/import-substitution" style="text-decoration: none; color: #0366d6;">← Previous: Rethinking import substitution in the knowledge age</a>
