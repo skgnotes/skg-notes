@@ -71,6 +71,9 @@ description: "An app I built — one in a series — in a bid to reclaim my phon
     <a href="https://notes.sijokuruvilla.in/assistant-who-can" style="text-decoration: none; color: #0366d6;">Next: The difference between an assistant who knows and an assistant who can →</a>
   </div>
   <div>
+    <a href="https://notes.sijokuruvilla.in/where-my-time-goes" style="text-decoration: none; color: #0366d6;">← Previous: Where my time goes</a>
+  </div>
+  <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>
   </div>
 </nav>

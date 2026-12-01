@@ -6,6 +6,7 @@ layout: page
 
 ## Attention and automation
 
+[Where my time goes](/where-my-time-goes)  
 [The feed you never chose](/bold/)  
 [The difference between an assistant who knows and an assistant who can](/assistant-who-can)  
 [Cheap to do, expensive to carry](/expensive-to-carry)  
