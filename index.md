@@ -16,6 +16,7 @@ layout: page
 
 ## Managing work and information
 
+[Touch it once](/touch-it-once)  
 [Braindump](/braindump)  
 [Allow things to pile up](/batch)  
 [Common email productivity mistakes](/email)  

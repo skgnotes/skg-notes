@@ -26,7 +26,7 @@ Do it enough number of times. You will be pleased with the results. And what it'
     <a href="https://notes.sijokuruvilla.in/batch" style="text-decoration: none; color: #0366d6;">Next: Allow things to pile up →</a>
   </div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/out-of-the-loop" style="text-decoration: none; color: #0366d6;">← Previous: Remove yourself from the loop</a>
+    <a href="https://notes.sijokuruvilla.in/touch-it-once" style="text-decoration: none; color: #0366d6;">← Previous: Touch it once</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>
