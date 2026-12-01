@@ -60,8 +60,7 @@ layout: page
 [Read slowly](/slowly)  
 [Books that made me Rethink](/rbooks)  
 [Never split the difference](/never)  
-[Calvin & Hobbes](/cnh)  
-[KCC](/kcc)
+[Calvin & Hobbes](/cnh)
 
 ## Teaching
 
@@ -73,5 +72,4 @@ layout: page
 [Story of my signature](/signature)  
 [What does your name mean?](/name)  
 [Board games](/boardgames)  
-[I once travelled to Singapore on a 1 dollar ticket](/singapore)  
-[Come in, sit down](/come-in-sit-down)
+[I once travelled to Singapore on a 1 dollar ticket](/singapore)

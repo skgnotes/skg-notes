@@ -36,7 +36,7 @@ I also take this occasion to sincerely thank all the students who were generous 
     <a href="https://notes.sijokuruvilla.in/rejected" style="text-decoration: none; color: #0366d6;">Next: Rejected successfully →</a>
   </div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/kcc" style="text-decoration: none; color: #0366d6;">← Previous: KCC</a>
+    <a href="https://notes.sijokuruvilla.in/cnh" style="text-decoration: none; color: #0366d6;">← Previous: Calvin & Hobbes</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>
