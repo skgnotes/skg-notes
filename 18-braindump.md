@@ -2,6 +2,7 @@
 layout: post
 title: Braindump
 permalink: /braindump
+related: /presence
 ---
 
 Make it your foundational routine.
@@ -19,11 +20,13 @@ You see, our brains are amazing pattern recognition engines. And poor memory dev
 Do it enough number of times. You will be pleased with the results. And what it's doing to your life in general. With each routine iteration, the brain eases further. As a result of conditioning via muscle memory / click whirr effects. Not to mention the fact that you keep getting better at it as well.
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#managing-work-and-information" style="text-decoration: none; color: #0366d6;">Managing work and information</a></div>
+  <div>Related: <a href="https://notes.sijokuruvilla.in/presence" style="text-decoration: none; color: #0366d6;">Your mind is for having ideas, not holding them</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/reduce" style="text-decoration: none; color: #0366d6;">Next: Bring down cost of experimentation →</a>
+    <a href="https://notes.sijokuruvilla.in/batch" style="text-decoration: none; color: #0366d6;">Next: Allow things to pile up →</a>
   </div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/work" style="text-decoration: none; color: #0366d6;">← Previous: Parkinson Law</a>
+    <a href="https://notes.sijokuruvilla.in/out-of-the-loop" style="text-decoration: none; color: #0366d6;">← Previous: Remove yourself from the loop</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

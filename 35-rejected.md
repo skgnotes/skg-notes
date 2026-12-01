@@ -19,8 +19,9 @@ If you aren't having fun, you ain't doing it right. **Everyone was clearly havin
 Note: We are midway into our our course. Before the end of the course, the plan is that each student will hack together their MVP's and have them available in the Actions for Google store as a fully published agent.
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#teaching" style="text-decoration: none; color: #0366d6;">Teaching</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/never" style="text-decoration: none; color: #0366d6;">Next: Never split the difference →</a>
+    <a href="https://notes.sijokuruvilla.in/signature" style="text-decoration: none; color: #0366d6;">Next: Story of my signature →</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/openexam" style="text-decoration: none; color: #0366d6;">← Previous: The open exam experiment</a>

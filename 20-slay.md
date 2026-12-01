@@ -15,11 +15,12 @@ Hoax-Slayer is owned and operated by Brett Christensen from his home office in B
 Taking a cue from Brett, each of us can also do our bit towards the phenomenon and social menace of hoaxes. Each time we come across questionable information or appeals to forward information, we can commit to take out a moment to do a search & verify. Should it turn out to be a hoax, we could also share back the hoax slaying information. Both these actions, together and individually, can contribute to curbing the propagation of hoaxes. Armed with the sword that is the internet, each of us can be hoax slayers ourselves.
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#principles" style="text-decoration: none; color: #0366d6;">Principles</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/priorities" style="text-decoration: none; color: #0366d6;">Next: Priorities →</a>
+    <a href="https://notes.sijokuruvilla.in/ask" style="text-decoration: none; color: #0366d6;">Next: Asking for favours & Ben Franklin effect →</a>
   </div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/reduce" style="text-decoration: none; color: #0366d6;">← Previous: Bring down cost of experimentation</a>
+    <a href="https://notes.sijokuruvilla.in/import-substitution" style="text-decoration: none; color: #0366d6;">← Previous: Rethinking import substitution in the knowledge age</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

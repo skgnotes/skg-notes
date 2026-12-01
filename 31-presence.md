@@ -2,6 +2,7 @@
 layout: post
 title: Your mind is for having ideas, not holding them
 permalink: /presence
+related: /braindump
 ---
 
 At some point this week, I stopped thinking about whether the badminton poll had gone out.
@@ -23,11 +24,13 @@ That's the quality of day and life I am after. Not more hours. Not more efficien
 The coffee tastes better when you're present.
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
-  <div>
-    <a href="https://notes.sijokuruvilla.in/skills" style="text-decoration: none; color: #0366d6;">← Previous: Skills are the new apps</a>
-  </div>
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#attention-and-automation" style="text-decoration: none; color: #0366d6;">Attention and automation</a></div>
+  <div>Related: <a href="https://notes.sijokuruvilla.in/braindump" style="text-decoration: none; color: #0366d6;">Braindump</a></div>
   <div>
     <a href="https://notes.sijokuruvilla.in/out-of-the-loop" style="text-decoration: none; color: #0366d6;">Next: Remove yourself from the loop →</a>
+  </div>
+  <div>
+    <a href="https://notes.sijokuruvilla.in/skills" style="text-decoration: none; color: #0366d6;">← Previous: Skills are the new apps</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

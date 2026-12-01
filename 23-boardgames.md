@@ -2,6 +2,7 @@
 layout: post
 title: Board games
 permalink: /boardgames
+related: /books
 ---
 
 Sharing my love for board games.
@@ -39,11 +40,13 @@ For those looking at where to start, my guidance for gateway games would be Sett
 I do have a lot more thoughts surrounding board games — and strategy board games that too. But for now, I'll just leave it at that. Closing with the strong advocacy that anyone who hasn't tried it yet and is even mildly interested, you should absolutely check out board games. Every child and every adult needs and deserves to be introduced to this fascinatingly amazing world.
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#stories" style="text-decoration: none; color: #0366d6;">Stories</a></div>
+  <div>Related: <a href="https://notes.sijokuruvilla.in/books" style="text-decoration: none; color: #0366d6;">Books</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/signature" style="text-decoration: none; color: #0366d6;">Next: Story of my signature →</a>
+    <a href="https://notes.sijokuruvilla.in/singapore" style="text-decoration: none; color: #0366d6;">Next: I once travelled to Singapore on a 1 dollar ticket →</a>
   </div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/import-substitution" style="text-decoration: none; color: #0366d6;">← Previous: Rethinking import substitution in the knowledge age</a>
+    <a href="https://notes.sijokuruvilla.in/name" style="text-decoration: none; color: #0366d6;">← Previous: What does your name mean?</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

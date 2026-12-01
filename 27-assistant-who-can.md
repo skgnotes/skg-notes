@@ -81,11 +81,12 @@ That's the bet: consistent, incremental investment in a system that gets better 
 The productivity isn't in any one automation. It's in the accumulation.
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
-  <div>
-    <a href="https://notes.sijokuruvilla.in/singapore" style="text-decoration: none; color: #0366d6;">← Previous: I once travelled to Singapore on a 1 dollar ticket</a>
-  </div>
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#attention-and-automation" style="text-decoration: none; color: #0366d6;">Attention and automation</a></div>
   <div>
     <a href="https://notes.sijokuruvilla.in/expensive-to-carry" style="text-decoration: none; color: #0366d6;">Next: Cheap to do, expensive to carry →</a>
+  </div>
+  <div>
+    <a href="https://www.sijokuruvilla.in/bold/" style="text-decoration: none; color: #0366d6;">← Previous: The feed you never chose</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

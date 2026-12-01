@@ -31,11 +31,12 @@ And looking forward to reading the views of all the other who decide to go ahead
 I also take this occasion to sincerely thank all the students who were generous with their comments. Appreciate it. Your words meant a lot to me!
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#teaching" style="text-decoration: none; color: #0366d6;">Teaching</a></div>
   <div>
     <a href="https://notes.sijokuruvilla.in/rejected" style="text-decoration: none; color: #0366d6;">Next: Rejected successfully →</a>
   </div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/evernote" style="text-decoration: none; color: #0366d6;">← Previous: Evernote visit</a>
+    <a href="https://notes.sijokuruvilla.in/cnh" style="text-decoration: none; color: #0366d6;">← Previous: Calvin & Hobbes</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

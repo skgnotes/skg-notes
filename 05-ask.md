@@ -15,11 +15,12 @@ It works the other way around too.
 Best to start with favours that people can readily offer and does not really cost them much ie stays within their affordable losses. Over time, the favours can be gradually dialled up to get to the point of skin in the game. Rather than opening or leading with a big ask, adopt a foot in the door approach to get to skin in the game aka partnerships.
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#people-and-influence" style="text-decoration: none; color: #0366d6;">People and influence</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/batch" style="text-decoration: none; color: #0366d6;">Next: Allow things to pile up →</a>
+    <a href="https://notes.sijokuruvilla.in/compliment" style="text-decoration: none; color: #0366d6;">Next: Compliment people →</a>
   </div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/email" style="text-decoration: none; color: #0366d6;">← Previous: Common email productivity mistakes</a>
+    <a href="https://notes.sijokuruvilla.in/slay" style="text-decoration: none; color: #0366d6;">← Previous: Slaying hoaxes</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

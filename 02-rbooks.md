@@ -62,11 +62,12 @@ The ones that came top of mind:
 45. Never Split the difference -->
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#books-and-reading" style="text-decoration: none; color: #0366d6;">Books and reading</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/projects" style="text-decoration: none; color: #0366d6;">Next: Projects worth pursuing →</a>
+    <a href="https://notes.sijokuruvilla.in/never" style="text-decoration: none; color: #0366d6;">Next: Never split the difference →</a>
   </div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/books" style="text-decoration: none; color: #0366d6;">← Previous: Books</a>
+    <a href="https://notes.sijokuruvilla.in/slowly" style="text-decoration: none; color: #0366d6;">← Previous: Read slowly</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

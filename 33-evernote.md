@@ -2,6 +2,7 @@
 layout: post
 title: Evernote visit
 permalink: /evernote
+related: /productivity
 ---
 
 One of the companies that we visited in my recent trip to Silicon Valley along with the SVSquare fellows is Evernote. I was also quite looking forward to the meeting in that Evernote happened to be one of my favourite productivity applications. I use Evernote almost only for clipping articles though.
@@ -21,11 +22,13 @@ Some trivia before I wrap up this article. Ever wondered why Evernote has an ele
 They also have Hobbit themed food names. Now that's only because their CEO happened to be a huge hobbit fan. Not everything is related to productivity calls I guess. Or is it?
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#managing-work-and-information" style="text-decoration: none; color: #0366d6;">Managing work and information</a></div>
+  <div>Related: <a href="https://notes.sijokuruvilla.in/productivity" style="text-decoration: none; color: #0366d6;">Make decisions about productivity</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/openexam" style="text-decoration: none; color: #0366d6;">Next: The open exam experiment →</a>
+    <a href="https://notes.sijokuruvilla.in/priorities" style="text-decoration: none; color: #0366d6;">Next: Priorities →</a>
   </div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/out-of-the-loop" style="text-decoration: none; color: #0366d6;">← Previous: Remove yourself from the loop</a>
+    <a href="https://notes.sijokuruvilla.in/productivity" style="text-decoration: none; color: #0366d6;">← Previous: Make decisions about productivity</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

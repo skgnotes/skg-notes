@@ -35,11 +35,12 @@ Understand the way the world works
 Profounder -->
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#books-and-reading" style="text-decoration: none; color: #0366d6;">Books and reading</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/done" style="text-decoration: none; color: #0366d6;">Next: Almost done →</a>
+    <a href="https://notes.sijokuruvilla.in/openexam" style="text-decoration: none; color: #0366d6;">Next: The open exam experiment →</a>
   </div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/batch" style="text-decoration: none; color: #0366d6;">← Previous: Allow things to pile up</a>
+    <a href="https://notes.sijokuruvilla.in/never" style="text-decoration: none; color: #0366d6;">← Previous: Never split the difference</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

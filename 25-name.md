@@ -2,6 +2,7 @@
 layout: post
 title: What does your name mean?
 permalink: /name
+related: /signature
 ---
 
 Ever since I started traveling and meeting people from outside Kerala, I've been asked this question on multiple occasions: "What does your name Sijo mean?". Let me get to the answer straight away. **It does not mean anything. Its just Sijo!**
@@ -47,8 +48,10 @@ At the end of the day, the name is just a string of sounds patched together and 
 And when seen from that context, I know that the conversation has passed the initial awkward stages and is transitioning into some sort of a comfort stage every time I hear this question come my way: "What does your name mean?"
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#stories" style="text-decoration: none; color: #0366d6;">Stories</a></div>
+  <div>Related: <a href="https://notes.sijokuruvilla.in/signature" style="text-decoration: none; color: #0366d6;">Story of my signature</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/singapore" style="text-decoration: none; color: #0366d6;">Next: I once travelled to Singapore on a 1 dollar ticket →</a>
+    <a href="https://notes.sijokuruvilla.in/boardgames" style="text-decoration: none; color: #0366d6;">Next: Board games →</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/signature" style="text-decoration: none; color: #0366d6;">← Previous: Story of my signature</a>

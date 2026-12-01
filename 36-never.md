@@ -19,8 +19,12 @@ Traditionally, negotiations are viewed as win-lose battles and meeting midway as
 The book presents its entire premise in the backdrop of hostage negotiation. I would argue that it's not really about hostage negotiation. Understood what it really is about and bringing those principles into your life is really bound to enrich your life & your relationships significantly. This is what in turn also made me go, wish I had picked this up sooner.
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#books-and-reading" style="text-decoration: none; color: #0366d6;">Books and reading</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/rejected" style="text-decoration: none; color: #0366d6;">← Previous: Rejected successfully</a>
+    <a href="https://notes.sijokuruvilla.in/cnh" style="text-decoration: none; color: #0366d6;">Next: Calvin & Hobbes →</a>
+  </div>
+  <div>
+    <a href="https://notes.sijokuruvilla.in/rbooks" style="text-decoration: none; color: #0366d6;">← Previous: Books that made me Rethink</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

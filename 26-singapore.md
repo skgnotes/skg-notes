@@ -23,11 +23,9 @@ At this stage it's interesting to note that domestic travel within in India is c
 Domestic air travel expenses have really shot up since the exit of the two of the main players from the market: Air Deccan & Kingfisher. There was a time when it was normal to get a Cochin — Delhi ticket for around 4k with the peak rate working out to be around 8k. I haven't even seen a sub 10k fare for Cochin — Delhi anytime in the recent past. I recently did come across some articles which mention that Captain Gopinath is soon going to be back with his next airline in an effort to make air travel cheap and affordable again. And I'm also really looking forward to Tony throwing in a dash of much needed competition into the Indian commercial aviation sector with his award winning Air Asia fleet!
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#stories" style="text-decoration: none; color: #0366d6;">Stories</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/name" style="text-decoration: none; color: #0366d6;">← Previous: What does your name mean?</a>
-  </div>
-  <div>
-    <a href="https://notes.sijokuruvilla.in/assistant-who-can" style="text-decoration: none; color: #0366d6;">Next: The difference between an assistant who knows and an assistant who can →</a>
+    <a href="https://notes.sijokuruvilla.in/boardgames" style="text-decoration: none; color: #0366d6;">← Previous: Board games</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

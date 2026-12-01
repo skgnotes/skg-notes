@@ -25,11 +25,12 @@ The badminton poll falls into the second category. I didn't optimise the two min
 The clearest way I know to think about this: every task you do has two costs. The execution cost — the time it takes to actually do it. And the running cost — the attention it consumes while it's waiting to be done. Recurring tasks with fixed deadlines have high running costs relative to their execution costs. They're cheap to do and expensive to carry.
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
-  <div>
-    <a href="https://notes.sijokuruvilla.in/assistant-who-can" style="text-decoration: none; color: #0366d6;">← Previous: The difference between an assistant who knows and an assistant who can</a>
-  </div>
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#attention-and-automation" style="text-decoration: none; color: #0366d6;">Attention and automation</a></div>
   <div>
     <a href="https://notes.sijokuruvilla.in/tasks-worth-automating-first" style="text-decoration: none; color: #0366d6;">Next: The tasks worth automating first →</a>
+  </div>
+  <div>
+    <a href="https://notes.sijokuruvilla.in/assistant-who-can" style="text-decoration: none; color: #0366d6;">← Previous: The difference between an assistant who knows and an assistant who can</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

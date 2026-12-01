@@ -15,11 +15,12 @@ The exercise also made me reflect on the common email productivity mistakes that
 - Not relying on keyboard shortcuts and not using filters effectively
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#managing-work-and-information" style="text-decoration: none; color: #0366d6;">Managing work and information</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/ask" style="text-decoration: none; color: #0366d6;">Next: Asking for favours & Ben Franklin effect →</a>
+    <a href="https://notes.sijokuruvilla.in/search" style="text-decoration: none; color: #0366d6;">Next: Search, not sort →</a>
   </div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/projects" style="text-decoration: none; color: #0366d6;">← Previous: Projects worth pursuing</a>
+    <a href="https://notes.sijokuruvilla.in/batch" style="text-decoration: none; color: #0366d6;">← Previous: Allow things to pile up</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>

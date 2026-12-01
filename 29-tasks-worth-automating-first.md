@@ -17,11 +17,12 @@ The big automations get the attention. But it's the small ones, the ones that cr
 What are the things like this you can think of that you wish you'd automated away? Those nagging recurring ones that create background noise and persistent low grade anxiety. Let me know, I'd love to take a stab at it and get it done for you.
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
-  <div>
-    <a href="https://notes.sijokuruvilla.in/expensive-to-carry" style="text-decoration: none; color: #0366d6;">← Previous: Cheap to do, expensive to carry</a>
-  </div>
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#attention-and-automation" style="text-decoration: none; color: #0366d6;">Attention and automation</a></div>
   <div>
     <a href="https://notes.sijokuruvilla.in/skills" style="text-decoration: none; color: #0366d6;">Next: Skills are the new apps →</a>
+  </div>
+  <div>
+    <a href="https://notes.sijokuruvilla.in/expensive-to-carry" style="text-decoration: none; color: #0366d6;">← Previous: Cheap to do, expensive to carry</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/" style="text-decoration: none; color: #0366d6;">Notes Home</a>
