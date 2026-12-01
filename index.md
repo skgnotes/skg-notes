@@ -14,9 +14,16 @@ layout: page
 [Your mind is for having ideas, not holding them](/presence)  
 [Remove yourself from the loop](/out-of-the-loop)
 
-## Managing work and information
+## Focus and priorities
 
 [Touch it once](/touch-it-once)  
+[Don't send the email](/dont-send-the-email)  
+[Work the Q2s](/work-the-q2s)  
+[Manage attention, not time](/manage-attention)  
+[Big rocks](/big-rocks)
+
+## Managing work and information
+
 [Braindump](/braindump)  
 [Allow things to pile up](/batch)  
 [Common email productivity mistakes](/email)  
@@ -49,7 +56,8 @@ layout: page
 [Read slowly](/slowly)  
 [Books that made me Rethink](/rbooks)  
 [Never split the difference](/never)  
-[Calvin & Hobbes](/cnh)
+[Calvin & Hobbes](/cnh)  
+[KCC](/kcc)
 
 ## Teaching
 
@@ -61,4 +69,5 @@ layout: page
 [Story of my signature](/signature)  
 [What does your name mean?](/name)  
 [Board games](/boardgames)  
-[I once travelled to Singapore on a 1 dollar ticket](/singapore)
+[I once travelled to Singapore on a 1 dollar ticket](/singapore)  
+[Come in, sit down](/come-in-sit-down)

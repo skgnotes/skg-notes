@@ -37,7 +37,7 @@ Profounder -->
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
   <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#books-and-reading" style="text-decoration: none; color: #0366d6;">Books and reading</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/openexam" style="text-decoration: none; color: #0366d6;">Next: The open exam experiment →</a>
+    <a href="https://notes.sijokuruvilla.in/kcc" style="text-decoration: none; color: #0366d6;">Next: KCC →</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/never" style="text-decoration: none; color: #0366d6;">← Previous: Never split the difference</a>

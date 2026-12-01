@@ -25,6 +25,9 @@ Domestic air travel expenses have really shot up since the exit of the two of th
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
   <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#stories" style="text-decoration: none; color: #0366d6;">Stories</a></div>
   <div>
+    <a href="https://notes.sijokuruvilla.in/come-in-sit-down" style="text-decoration: none; color: #0366d6;">Next: Come in, sit down →</a>
+  </div>
+  <div>
     <a href="https://notes.sijokuruvilla.in/boardgames" style="text-decoration: none; color: #0366d6;">← Previous: Board games</a>
   </div>
   <div>

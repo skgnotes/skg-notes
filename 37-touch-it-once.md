@@ -16,9 +16,9 @@ And the part most people get wrong: deciding is not executing. Especially with e
 Touch it once means decide once. Then get out.
 
 <nav style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #eee;">
-  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#managing-work-and-information" style="text-decoration: none; color: #0366d6;">Managing work and information</a></div>
+  <div style="color: #6a737d;">Filed under <a href="https://notes.sijokuruvilla.in/#focus-and-priorities" style="text-decoration: none; color: #0366d6;">Focus and priorities</a></div>
   <div>
-    <a href="https://notes.sijokuruvilla.in/braindump" style="text-decoration: none; color: #0366d6;">Next: Braindump →</a>
+    <a href="https://notes.sijokuruvilla.in/dont-send-the-email" style="text-decoration: none; color: #0366d6;">Next: Don't send the email →</a>
   </div>
   <div>
     <a href="https://notes.sijokuruvilla.in/out-of-the-loop" style="text-decoration: none; color: #0366d6;">← Previous: Remove yourself from the loop</a>
