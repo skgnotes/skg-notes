@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1"><title>Rejected successfully · Reflections</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"><title>Rejected successfully · Rethink</title>
   <meta name="description" content="This is my personal website.  For capturing notes about me and my work.  Best way to reach me is email.">
   <meta property="og:title" content="Rejected successfully">
   <meta property="og:description" content="This is my personal website.  For capturing notes about me and my work.  Best way to reach me is email.">
@@ -13,20 +13,18 @@
   <link rel="stylesheet" href="/assets/site.css">
   <script>try{var t=localStorage.getItem('skg-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
-<body><div class="app">
-  <aside class="side">
-    <div class="brand-row">
-      <a class="brand" href="/">Reflections</a>
+<body><header class="masthead">
+  <div class="mh-in">
+    <div class="mh-row">
+      <span class="mh-spacer"></span>
+      <a class="brand" href="/">Rethink</a>
       <button class="theme-ico" type="button" title="Light / dark" aria-label="Toggle light or dark" onclick="var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark';try{localStorage.setItem('skg-theme',r.dataset.theme)}catch(e){}">◐</button>
     </div>
-    <div class="tools">
-      <button class="rand-ico" id="rand-top" type="button" title="Open a random note" aria-label="Let's go exploring: open a random note">↻ <span>Let's go exploring</span></button>
-    </div>
-    <script>(function(){var u=["/work-the-q2s","/manage-attention","/expensive-to-carry","/dont-send-the-email","/touch-it-once","/big-rocks","/out-of-the-loop","/done","/possible","/priorities","/slowly","/mail-works-best","/rbooks","/projects","/nothing-before-11am","/reduce","/where-my-time-goes","/batch","/ignore","/productivity","/search","/all-my-notes-are-drafts","/compliment","/moment","/cnh","/email","/work","/skills","/jit","/braindump","/signature","/books","/ask","/tasks-worth-automating-first","/never","/slay","/presence","/openexam","/rejected","/import-substitution","/evernote","/assistant-who-can","/singapore","/name","/boardgames",null].filter(Boolean),me="/rejected";
-      document.getElementById('rand-top').addEventListener('click',function(){var o=u.filter(function(x){return x!==me});location.href=o[Math.floor(Math.random()*o.length)]});})();</script>
-  </aside>
+    <button class="explore" type="button" aria-label="Let's go exploring: open a random note">↻ Let's go exploring</button>
+  </div>
+</header>
+<div class="page">
   <main>
-    <div class="col">
     <article class="prose essay">
   <h1>Rejected successfully</h1>
   <p>I offer a course on Entrepreneurship at guest faculty at XIME. As part of their course project, each student is working on developing their own Google Assistant bots.</p>
@@ -44,12 +42,11 @@
 <p>Note: We are midway into our our course. Before the end of the course, the plan is that each student will hack together their MVP’s and have them available in the Actions for Google store as a fully published agent.</p>
 
 </article>
-<nav class="essay-foot"><div class="pn"><a class="prev" href="/openexam"><small>← Previous</small>The open exam experiment</a><a class="next" href="/import-substitution"><small>Next →</small>Rethinking import substitution in the knowledge age</a></div>
-  <div class="home"><a href="/">← All notes</a></div>
-</nav>
+<div class="explore-wrap"><button class="explore" type="button" aria-label="Continue exploring: open a random note">↻ Continue exploring</button></div>
 
-    </div>
   </main>
 </div>
+<script>(function(){var u=["/work-the-q2s","/manage-attention","/expensive-to-carry","/dont-send-the-email","/touch-it-once","/big-rocks","/out-of-the-loop","/done","/possible","/priorities","/slowly","/mail-works-best","/rbooks","/projects","/nothing-before-11am","/reduce","/where-my-time-goes","/batch","/ignore","/productivity","/search","/all-my-notes-are-drafts","/compliment","/moment","/cnh","/email","/work","/skills","/jit","/braindump","/signature","/books","/ask","/tasks-worth-automating-first","/never","/slay","/presence","/openexam","/rejected","/import-substitution","/evernote","/assistant-who-can","/singapore","/name","/boardgames",null].filter(Boolean),me="/rejected";
+  document.querySelectorAll('.explore').forEach(function(b){b.addEventListener('click',function(){var o=u.filter(function(x){return x!==me});location.href=o[Math.floor(Math.random()*o.length)]})});})();</script>
 </body>
 </html>

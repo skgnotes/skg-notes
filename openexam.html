@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1"><title>The open exam experiment · Reflections</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"><title>The open exam experiment · Rethink</title>
   <meta name="description" content="This is my personal website.  For capturing notes about me and my work.  Best way to reach me is email.">
   <meta property="og:title" content="The open exam experiment">
   <meta property="og:description" content="This is my personal website.  For capturing notes about me and my work.  Best way to reach me is email.">
@@ -13,20 +13,18 @@
   <link rel="stylesheet" href="/assets/site.css">
   <script>try{var t=localStorage.getItem('skg-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
-<body><div class="app">
-  <aside class="side">
-    <div class="brand-row">
-      <a class="brand" href="/">Reflections</a>
+<body><header class="masthead">
+  <div class="mh-in">
+    <div class="mh-row">
+      <span class="mh-spacer"></span>
+      <a class="brand" href="/">Rethink</a>
       <button class="theme-ico" type="button" title="Light / dark" aria-label="Toggle light or dark" onclick="var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark';try{localStorage.setItem('skg-theme',r.dataset.theme)}catch(e){}">◐</button>
     </div>
-    <div class="tools">
-      <button class="rand-ico" id="rand-top" type="button" title="Open a random note" aria-label="Let's go exploring: open a random note">↻ <span>Let's go exploring</span></button>
-    </div>
-    <script>(function(){var u=["/work-the-q2s","/manage-attention","/expensive-to-carry","/dont-send-the-email","/touch-it-once","/big-rocks","/out-of-the-loop","/done","/possible","/priorities","/slowly","/mail-works-best","/rbooks","/projects","/nothing-before-11am","/reduce","/where-my-time-goes","/batch","/ignore","/productivity","/search","/all-my-notes-are-drafts","/compliment","/moment","/cnh","/email","/work","/skills","/jit","/braindump","/signature","/books","/ask","/tasks-worth-automating-first","/never","/slay","/presence","/openexam","/rejected","/import-substitution","/evernote","/assistant-who-can","/singapore","/name","/boardgames",null].filter(Boolean),me="/openexam";
-      document.getElementById('rand-top').addEventListener('click',function(){var o=u.filter(function(x){return x!==me});location.href=o[Math.floor(Math.random()*o.length)]});})();</script>
-  </aside>
+    <button class="explore" type="button" aria-label="Let's go exploring: open a random note">↻ Let's go exploring</button>
+  </div>
+</header>
+<div class="page">
   <main>
-    <div class="col">
     <article class="prose essay">
   <h1>The open exam experiment</h1>
   <p>I decided to have an open book and open laptop exam for the end term examination of my course. Even I wasn’t too sure how it was going to work out. All the more because we had our own share of concerns owing to wifi internet connectivity concerns that was prevalent at XIME campus. In any case, I eventually decided to back myself and go ahead with the plan. At the end of it all, I’m just really glad that I did.</p>
@@ -56,12 +54,11 @@
 <p>I also take this occasion to sincerely thank all the students who were generous with their comments. Appreciate it. Your words meant a lot to me!</p>
 
 </article>
-<nav class="essay-foot"><div class="pn"><a class="prev" href="/presence"><small>← Previous</small>Your mind is for having ideas, not holding them</a><a class="next" href="/rejected"><small>Next →</small>Rejected successfully</a></div>
-  <div class="home"><a href="/">← All notes</a></div>
-</nav>
+<div class="explore-wrap"><button class="explore" type="button" aria-label="Continue exploring: open a random note">↻ Continue exploring</button></div>
 
-    </div>
   </main>
 </div>
+<script>(function(){var u=["/work-the-q2s","/manage-attention","/expensive-to-carry","/dont-send-the-email","/touch-it-once","/big-rocks","/out-of-the-loop","/done","/possible","/priorities","/slowly","/mail-works-best","/rbooks","/projects","/nothing-before-11am","/reduce","/where-my-time-goes","/batch","/ignore","/productivity","/search","/all-my-notes-are-drafts","/compliment","/moment","/cnh","/email","/work","/skills","/jit","/braindump","/signature","/books","/ask","/tasks-worth-automating-first","/never","/slay","/presence","/openexam","/rejected","/import-substitution","/evernote","/assistant-who-can","/singapore","/name","/boardgames",null].filter(Boolean),me="/openexam";
+  document.querySelectorAll('.explore').forEach(function(b){b.addEventListener('click',function(){var o=u.filter(function(x){return x!==me});location.href=o[Math.floor(Math.random()*o.length)]})});})();</script>
 </body>
 </html>

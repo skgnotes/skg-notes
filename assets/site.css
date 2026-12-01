@@ -220,3 +220,26 @@ main{padding:40px clamp(16px,5vw,64px) 90px}
 .brand-row{justify-content:space-between}
 .brand-row .theme-ico{margin-left:auto}
 .side .tools .rand-ico{flex:1;width:100%;text-align:center}
+
+/* ===== mobile-first: no sidebar, title on top, one note, Let's go exploring ===== */
+.page{max-width:720px;margin:0 auto;padding:0 22px}
+.page .top{display:flex;align-items:center;justify-content:space-between;padding:26px 0 18px;margin:0 0 30px;border-bottom:1px solid var(--line)}
+.page .top .brand{margin:0;font-size:26px}
+.page main{padding:0 0 70px}
+.essay h1 a{color:inherit;text-decoration:none}
+.explore-wrap{margin:36px 0 8px}
+.explore{width:100%;font:inherit;font-size:16px;padding:14px 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.explore:hover{border-color:var(--accent);color:var(--accent)}
+.essay-foot{margin-top:22px}
+@media (max-width:640px){.page{padding:0 18px}.page .top{padding:18px 0 14px;margin-bottom:22px}.page .top .brand{font-size:24px}}
+
+/* ===== masthead on every page: centred Rethink, toggle right, Let's go exploring below ===== */
+.masthead{background:var(--panel);border-bottom:1px solid var(--line)}
+.mh-in{max-width:720px;margin:0 auto;padding:18px 22px 20px}
+.mh-row{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;margin-bottom:16px}
+.mh-row .brand{margin:0;text-align:center;font-size:30px}
+.mh-row .theme-ico{justify-self:end;width:44px;height:44px;font-size:18px}
+.masthead .explore{font-size:16px}
+.page .top{display:none}
+.page main{padding-top:34px}
+@media (max-width:640px){.mh-in{padding:14px 18px 18px}.mh-row .brand{font-size:28px}.page main{padding-top:26px}}
