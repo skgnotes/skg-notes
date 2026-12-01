@@ -42,7 +42,9 @@ layout: page
 [Almost done](/done)  
 [Rethinking import substitution in the knowledge age](/import-substitution)  
 [Slaying hoaxes](/slay)  
-[Mail works best](/mail-works-best)
+[Mail works best](/mail-works-best)  
+[Nothing before 11am](/nothing-before-11am)  
+[All my notes are drafts](/all-my-notes-are-drafts)
 
 ## People and influence
 
